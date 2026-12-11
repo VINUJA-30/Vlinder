@@ -1,21 +1,3 @@
-"""Objective MCQ assessment engine (Round 1 - quiz / aptitude).
-
-Quiz questions are objective multiple-choice items: exactly one option is
-correct and every question carries exactly one mark. This module is a pure
-grader - no AI call, no interview rubric, no explanation-length heuristic and
-no partial credit. The verdict for each question is a direct comparison
-between the submitted option index and the correct index stored with the
-question.
-
-Round separation (do not mix these evaluators):
-
-* Round 1 quiz  -> ``assessment.grade`` (objective MCQ, 1 mark per question)
-* Round 2 coding -> ``coding.judge`` (real sandboxed execution, test cases)
-* Round 3 technical / Round 4 HR -> ``interviews`` (AI rubric evaluation)
-
-The technical-interview evaluator must never be used for MCQ quizzes or
-coding submissions.
-"""
 
 import json
 
