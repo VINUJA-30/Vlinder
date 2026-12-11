@@ -2,9 +2,7 @@
 
 from knowledge import SUBJECTS, _q, _subject  # noqa: F401  (shared structures)
 
-# ---------------------------------------------------------------------------
-# Categories used by the assessment configuration screen (Round 1).
-# ---------------------------------------------------------------------------
+
 APTITUDE_SUBJECTS = ['Aptitude']
 TECHNICAL_SUBJECTS = [
     'Python',
