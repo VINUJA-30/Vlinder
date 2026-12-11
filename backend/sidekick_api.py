@@ -16,9 +16,7 @@ log = logging.getLogger(__name__)
 
 bp = Blueprint('sidekick', __name__, url_prefix='/api/sidekick')
 
-# Small in-process limiter: protects the expensive chat/quiz endpoints from
-# accidental loops in the UI. Keyed per user+route. Limits are configurable and
-# a value of 0 disables the bucket (used by the test suite).
+
 _WINDOW_SECONDS = 60
 
 
