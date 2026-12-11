@@ -1,9 +1,4 @@
-"""AI helper layer for Career Connect.
 
-Provider calls use plain HTTPS (httpx) rather than provider SDKs, so the
-container stays small and every helper keeps working when no API key is
-configured: each one falls back to deterministic, data-driven logic.
-"""
 
 import json
 import os
