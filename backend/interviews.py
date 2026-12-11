@@ -1,19 +1,4 @@
-"""Rounds 3 and 4: conversational Technical and HR interviews.
 
-Both rounds share the same persistence (InterviewSession + RoundQuestion) and the
-same Sidekick feedback hooks, but they are deliberately different experiences:
-
-* Round 3 (technical) asks concept questions, scores technical correctness from
-  required key points, and branches: a weak answer gets a simpler clarification
-  on the same topic, a partial answer gets a probe on the missing point, and a
-  strong answer escalates to a harder topic.
-* Round 4 (HR) asks behavioural questions, scores a STAR-style structure with
-  communication/confidence/professionalism dimensions, and follows up on the
-  weakest part of the story (missing outcome, no personal ownership, too short).
-
-Scoring is deterministic and explainable: every score lists the points it matched
-and the points it missed. No LLM key is required, and nothing is randomised.
-"""
 
 import hashlib
 import json
