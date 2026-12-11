@@ -1,14 +1,4 @@
-"""Round 1 question-bank extensions: aptitude and technical assessment categories.
 
-The base bank in knowledge.py already covers Python, Java, SQL, DBMS, Data
-Structures, Aptitude and AI/ML. This module extends the *same* structures (no
-duplicate bank, no parallel engine) so the existing adaptive quiz logic,
-topic-performance tracking and Sidekick recommendations work unchanged.
-
-Every question is topic-tagged and difficulty-tagged, with a verified correct
-option index and an explanation, so topic-wise scoring and post-quiz
-explanations are computed from real data.
-"""
 
 from knowledge import SUBJECTS, _q, _subject  # noqa: F401  (shared structures)
 
