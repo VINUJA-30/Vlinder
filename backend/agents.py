@@ -706,7 +706,6 @@ def generate_question(interview_type, previous_questions, skills, lang='en', dom
     if result:
         return result
         
-    # Mock Fallback (Multilingual) - Large pool to avoid repeats
     mock_library = {
         'en': {
             'HR': [
