@@ -1,10 +1,4 @@
-"""REST API for the Career Connect Sidekick (Vlinder Track 2).
 
-Every route is authenticated and scoped to the JWT identity so one user can
-never read or mutate another user's memory, plan, quizzes or sessions. The
-routes are thin: they validate input, delegate to ``sidekick`` services and
-return the service payload, which keeps the adaptive logic in one tested place.
-"""
 
 import logging
 import os
