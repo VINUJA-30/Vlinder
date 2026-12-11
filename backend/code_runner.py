@@ -1,22 +1,3 @@
-"""Isolated, resource-limited code execution for the coding round.
-
-Design notes (why this is safe enough to run untrusted candidate code):
-
-* The submitted program never runs inside the Flask process. It is compiled and
-  executed in a *child* process created with fork/exec.
-* Every child gets hard kernel limits before exec: CPU seconds, address space,
-  file size, core dump and process count, plus a wall-clock deadline enforced by
-  the parent that kills the whole process group.
-* The child runs in its own session (setsid), inside a throwaway temp directory,
-  with a minimal environment (no inherited secrets from the server process) and
-  no shell interpretation of the submitted code.
-* Output is captured to files with a hard read cap, so a program printing
-  forever cannot exhaust server memory.
-
-This is process-level isolation inside the already non-root, seccomp-filtered
-container - not a virtual machine. `describe_isolation()` reports exactly that,
-so the API never over-claims the sandbox.
-"""
 
 import os
 import shutil
