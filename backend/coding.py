@@ -1,9 +1,4 @@
-"""Round 2 - coding assessment: problem bank, real judging and submission history.
 
-Nothing here fabricates a result. A submission is only marked `accepted` after
-every test case was actually executed and its stdout matched the expected
-output. Hidden cases are executed but never serialised to the candidate.
-"""
 
 import json
 import hashlib
