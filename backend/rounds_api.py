@@ -1,11 +1,4 @@
-"""REST API for the four Career Connect interview rounds.
 
-Round 1 (assessment MCQs) reuses the existing adaptive quiz engine in
-``sidekick``; Round 2 (coding) uses the real execution sandbox in ``coding``;
-Rounds 3 and 4 (technical, HR) use the conversational engines in ``interviews``.
-The routes stay thin: validate input, delegate, return the service payload, and
-always scope every read/write to the JWT identity.
-"""
 
 import json
 import logging
