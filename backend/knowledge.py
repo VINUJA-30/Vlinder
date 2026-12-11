@@ -1,10 +1,4 @@
-"""Curated, topic-tagged question bank used by the adaptive quiz engine.
 
-Every question carries a subject, topic, difficulty, marks and an explanation so
-that topic-level accuracy and explanations are computed from real data. The
-Sidekick can additionally ask the configured LLM for extra questions, but the
-bank guarantees the app works (and stays accurate) without any API key.
-"""
 
 SUBJECTS = {}
 
